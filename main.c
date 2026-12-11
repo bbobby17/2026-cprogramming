@@ -10,7 +10,7 @@ int main(void) {
         printf("%d번째 자리 숫자 설정:",i+1);
         scanf("%d",&set_num[i]);
     }
-
+    printf("\n----------숫자 야구 게임 시작!----------\n\n");
     while (strike<3) {
         strike=0;
         ball=0;
